@@ -1,0 +1,25 @@
+# Variables d'environnement
+.env
+*.env
+
+# Binaires Go compiles
+services/*/main
+services/*/*.exe
+
+# Dependances
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+*.out
